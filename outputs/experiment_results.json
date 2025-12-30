@@ -1,0 +1,87 @@
+{
+  "experiment_info": {
+    "date": "2025-12-03 01:05:04",
+    "dataset": "WeatherBench2 / ERA5",
+    "variable": "2m_temperature",
+    "lr_resolution": "32x64",
+    "hr_resolution": "64x128",
+    "train_years": [
+      2015,
+      2016,
+      2017,
+      2018
+    ],
+    "val_years": [
+      2019
+    ],
+    "test_years": [
+      2020
+    ],
+    "n_optuna_trials": 50
+  },
+  "baseline_results": {
+    "SRCNN": {
+      "test_rmse_kelvin": 16.026508331298828,
+      "test_mae_kelvin": 15.997838973999023,
+      "lat_weighted_rmse": 1.4163711507523127,
+      "n_params": 57281,
+      "config": {
+        "hidden_channels": 64,
+        "kernel_size": 9
+      }
+    },
+    "UNet": {
+      "test_rmse_kelvin": 16.045106887817383,
+      "test_mae_kelvin": 16.03458023071289,
+      "lat_weighted_rmse": 1.4181705505667261,
+      "n_params": 1926433,
+      "config": {
+        "base_channels": 32,
+        "depth": 3,
+        "kernel_size": 3
+      }
+    }
+  },
+  "optimized_results": {
+    "SRCNN": {
+      "test_rmse_kelvin": 16.066518783569336,
+      "test_mae_kelvin": 16.044851303100586,
+      "lat_weighted_rmse": 1.4204481557339157,
+      "n_params": 209793,
+      "config": {
+        "hidden_channels": 128,
+        "kernel_size": 5,
+        "learning_rate": 0.0006431168302465538,
+        "loss_function": "mae",
+        "optimizer": "adam",
+        "weight_decay": 3.717131848710563e-06
+      }
+    },
+    "UNet": {
+      "test_rmse_kelvin": 16.03583526611328,
+      "test_mae_kelvin": 16.02630043029785,
+      "lat_weighted_rmse": 1.4173550886311148,
+      "n_params": 20151873,
+      "config": {
+        "base_channels": 64,
+        "depth": 3,
+        "kernel_size": 5,
+        "learning_rate": 0.0011347000946969688,
+        "loss_function": "mae",
+        "optimizer": "adam",
+        "weight_decay": 1.66871783664848e-05
+      }
+    }
+  },
+  "improvements": {
+    "SRCNN": {
+      "rmse_reduction_pct": -0.24965170305222273
+    },
+    "UNet": {
+      "rmse_reduction_pct": 0.057784729870036244
+    }
+  },
+  "bilinear_baseline": {
+    "rmse_kelvin": 5.011724948883057
+  }
+}

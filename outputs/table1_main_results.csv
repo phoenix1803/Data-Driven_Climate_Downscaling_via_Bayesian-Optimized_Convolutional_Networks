@@ -1,0 +1,6 @@
+Model,Validation RMSE,Test RMSE (normalized),Lat-Weighted RMSE (K)
+Bilinear (Baseline),0.1944,0.1944,-
+SRCNN Baseline,0.0378,0.6217,1.4164
+SRCNN Optimized,0.0323,0.6232,1.4204
+UNet Baseline,0.0245,0.6224,1.4182
+UNet Optimized,0.0211,0.6220,1.4174

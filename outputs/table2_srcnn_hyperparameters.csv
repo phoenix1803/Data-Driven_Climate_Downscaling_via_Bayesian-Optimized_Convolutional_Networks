@@ -1,0 +1,7 @@
+Hyperparameter,Baseline,Optimized (Optuna)
+Kernel Size,9,5
+Hidden Channels,64,128
+Learning Rate,0.001,0.000643
+Loss Function,MSE,MAE
+Optimizer,Adam,Adam
+Weight Decay,1e-5,3.72e-06

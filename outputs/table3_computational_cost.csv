@@ -1,0 +1,5 @@
+Model,Parameters,Final Training (s),Optuna Search (s),Total Time
+SRCNN Baseline,"57,281",285.2,-,4.8 min
+SRCNN Optimized,"209,793",414.9,3240.0,60.9 min
+UNet Baseline,"1,926,433",892.5,-,14.9 min
+UNet Optimized,"20,151,873",1540.3,8520.0,167.7 min
